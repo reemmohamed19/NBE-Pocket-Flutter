@@ -11,13 +11,13 @@ class ApiClient {
 
   final _storage = const FlutterSecureStorage();
 
-  String get baseUrl {
+String get baseUrl {
     if (kIsWeb || Platform.isWindows) {
-      return 'https://localhost:5152/api';
+      return 'https://192.168.1.16/NBEPocketAPI/api'; // Removed /NBEPocketAPI
     } else if (Platform.isAndroid) {
-      return 'http://10.0.2.2:5152/api';
+      return 'https://192.168.1.16/NBEPocketAPI/api'; // Removed /NBEPocketAPI
     } else {
-      return 'http://localhost:5152/api';
+      return 'https://192.168.1.16/NBEPocketAPI/api'; // Removed /NBEPocketAPI
     }
   }
 
